@@ -1,0 +1,7 @@
+{
+  "name": "team-chats",
+  "version": "0.1.0",
+  "description": "Claude Chats: soukromý chat dvou lidí v panelu vedle Claude Code, s přeposíláním promptů.",
+  "author": { "name": "marcokrystyn" },
+  "types": "./types/index.d.ts"
+}

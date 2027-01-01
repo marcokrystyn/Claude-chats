@@ -1,0 +1,11 @@
+{
+  "name": "team-chats",
+  "owner": { "name": "marcokrystyn" },
+  "plugins": [
+    {
+      "name": "team-chats",
+      "source": "./mods/team-chats",
+      "description": "Claude Chats: soukromý chat dvou lidí v panelu vedle Claude Code, s přeposíláním promptů."
+    }
+  ]
+}
